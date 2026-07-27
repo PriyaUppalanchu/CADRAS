@@ -125,23 +125,6 @@ CADRAS/
 
 ---
 
-## 📸 Application Preview
-
-> Add screenshots of your application here.
-
-| Home | Driver Activity |
-|------|-----------------|
-| ![](assets/home.png) | ![](assets/driver_behavior.png) |
-
-| Drowsiness | Road Analysis |
-|------------|---------------|
-| ![](assets/drowsiness.png) | ![](assets/road_analysis.png) |
-
-| Risk Dashboard |
-|----------------|
-| ![](assets/risk_dashboard.png) |
-
----
 
 ## 🚀 Future Enhancements
 
