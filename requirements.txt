@@ -1,0 +1,9 @@
+streamlit>=1.35
+tensorflow>=2.15
+ultralytics>=8.2
+opencv-python-headless
+numpy
+pillow
+matplotlib
+pandas
+scikit-learn
